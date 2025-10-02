@@ -1,0 +1,18 @@
+<ol class="breadcrumb">
+    <li class="breadcrumb-item"> <a href="/articles/list">Articles</a></li>
+    <li class="breadcrumb-item active">Add</li>
+</ol>
+
+<h1 class="displa-4">Add Articles</h1>
+<form methode="post" action="/articles/create">
+    <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" name="title" id="title" class="form-control" placeholder="Title">
+    </div>
+
+    <div class="form-group">
+        <label for="body">Body</label>
+        <textarea name="body" id="body" class="form-control" placeholder="body"></textarea>
+    </div>
+    <input type="submit" value="submit" class="btn btn-primary">
+</form>
